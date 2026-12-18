@@ -4,7 +4,8 @@ LUANGWASTAY — TRAVEL MARKETPLACE
 LuangwaStay brings accommodation booking, safari guides and locally hosted
 experiences together in one mobile-first marketplace. The Next.js App Router
 application is in /app and keeps the existing forest-green, cream and gold design.
-The original multi-page HTML starter remains in the repository as a reference.
+The prior static HTML/JavaScript site has been removed; the Next.js app is the
+single active frontend.
 
 LOCAL DEVELOPMENT
 -----------------
